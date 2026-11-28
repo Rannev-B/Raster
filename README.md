@@ -39,4 +39,4 @@ Raster reimagines the Android home screen as a modular technical dashboard. Ever
 ## INSTALLATION
 
 ### APK Release
-Download the latest `.apk` from the [Releases](https://github.com/username/raster/releases) tab and install it on your Android device.
+Download the latest `.apk` from the [Releases](https://github.com/rannev-b/raster/releases) tab and install it on your Android device.

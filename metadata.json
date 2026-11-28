@@ -1,0 +1,6 @@
+{
+  "name": "Raster",
+  "description": "Swiss Brutalist Android Launcher with adaptive bento widgets, live hardware telemetry, and architectural customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
